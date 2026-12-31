@@ -22,6 +22,8 @@ Programming: Python, R, Java, C, JavaScript, HTML
 
 Data Analytics: Pandas, NumPy, Statistics, Data Cleaning, Exploratory Data Analysis, Regression Analysis
 
+AI & Machine Learning: Artificial Intelligence (AI), LLMs, Generative AI, Agentic AI, Machine Learning, Predictive Modelling, Classification, Regression, Random Forest, Model Evaluation, 
+
 Database: SQL, Database Management Systems
 
 Visualization & Reporting: Power BI, Microsoft Excel
