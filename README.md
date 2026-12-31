@@ -1,11 +1,14 @@
-Rajini-Peddolla
+# **Rajini-Peddolla**
+---
 
 Business Data Analytics Graduate | Data Analayst | Business Analyst| Buisness Intelligence Analyst| AI/ ML Engineer
 
-👋 About Me
+---
+## **👋 About Me**
 
-
+---
 I am a Master's graduate in Business Data Analytics from the University of Windsor, with a hands-on experience in regression modelling, data analysis, and applied machine learning.
+
 
 
 My work includes:
@@ -25,10 +28,10 @@ My work includes:
 
 I focus on applying analytical thinking, programming and technology to solve practical problems, generate meaningful insights and support business decision-making.
 
+---
+## **🛠️ Technical Skills**
 
-🛠️ Technical Skills
-
-
+---
 •	Tech & Development: Python, Java, C, R, SQL, MySQL, HTML, JavaScript, OOPs, DSA Concepts, Pandas, NumPy, Scikit-learn, Selenium, SQL.
 
 •	Analytics & Business Intelligence: Power BI, Microsoft Excel, Strong Statistical Knowledge.
@@ -46,23 +49,29 @@ I focus on applying analytical thinking, programming and technology to solve pra
 •	Business Analysis & Finance: User Stories, Use Cases, Functional & Non-Functional Requirements, Acceptance Criteria, Backlog refinement, User persona, Accounting Principles, Financial Management, International Finance
 
 
-🎓 Education
+## **🎓 Education**
 
-
+---
 Master's in Business Data Analytics – University of Windsor, Canada Jan 2025 - Apr 2026
 
 B.Tech in Computer Science and Engineering - Mallareddy Engineering College for Women, India Sep 2023 - May 2017
 
-📂 Featured Projects
-
+---
+## **📂 Featured Projects**
+---
 International Student Data Analysis – Python, Statistical Analysis and Regression Modelling
 
-📜 Certifications
+---
+## **📜 Certifications**
 
+---
 GenAI Powered Data Analytics – Forage
+
 Python for Data Science & AI: Hands-On Development
 
-🤝 Connect With Me
+---
+## **🤝 Connect With Me**
+---
 LinkedIn: www.linkedin.com/in/rajini-peddolla
 
 📍 Canada | Open to Relocation Across Canada
