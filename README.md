@@ -12,6 +12,7 @@ I am a Master's graduate in Business Data Analytics from the University of Winds
 
 
 My work includes:
+
 •	Data analysis, data cleaning and statistical modelling
 
 •	Python-based data processing and exploratory data analysis
