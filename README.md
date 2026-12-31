@@ -3,7 +3,7 @@ Business Data Analytics Graduate | Data Analayst | Business Analyst| Buisness In
 
 👋 About Me
 
-I am a Master's graduate in Business Data Analytics from the University of Windsor, Canada, with a background in Computer Science and experience in software development and system administration.
+I am a Master's graduate in Business Data Analytics from the University of Windsor, with a background in Computer Science and experience in software development and system administration.
 
 My work includes:
 
@@ -18,7 +18,7 @@ I focus on applying analytical thinking, programming and technology to solve pra
 
 🛠️ Technical Skills
 
-Programming: Python, Java, C, JavaScript, HTML
+Programming: Python, R, Java, C, JavaScript, HTML
 
 Data Analytics: Pandas, NumPy, Statistics, Data Cleaning, Exploratory Data Analysis, Regression Analysis
 
@@ -30,7 +30,7 @@ Development Practices: Agile, Scrum, Software Development Life Cycle (SDLC), Obj
 
 IT & Systems: Windows Administration, Active Directory, System Administration, IT Troubleshooting
 
-Tools: GitHub, Jupyter Notebook, Visual Studio Code, Microsoft Office
+Tools: GitHub, Jupyter Notebook, Visual Studio Code,RStudio, Microsoft Office, Microsoft Project
 
 🎓 Education
 
